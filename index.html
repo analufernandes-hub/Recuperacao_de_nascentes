@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 | Recuperação de Nascentes</title>
+    <!-- Vinculando o arquivo CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Agrinho<span>2026</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#importancia">Importância</a></li>
+                    <li><a href="#passos">Como Recuperar</a></li>
+                    <li><a href="#calculadora">Simulador</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <section class="hero">
+        <h2>Preservar Nascentes é Garantir o Futuro</h2>
+        <p>Aprenda técnicas práticas para proteger os olhos d'água da nossa região e transformar a realidade ambiental da sua comunidade rural ou urbana.</p>
+        <a href="#passos" class="btn">Começar Aprendizado</a>
+    </section>
+
+    <div class="container">
+        
+        <!-- Importância -->
+        <section id="importancia" class="secao-info">
+            <h2 class="section-title">Por que recuperar?</h2>
+            <p class="texto-centralizado">
+                As nascentes são os pontos iniciais de rios e riachos que abastecem nossas cidades e lavouras. A degradação do solo, desmatamento e o pisoteio do gado ameaçam a segurança hídrica e a biodiversidade local.
+            </p>
+        </section>
+
+        <!-- Passos Práticos -->
+        <section id="passos">
+            <h2 class="section-title">3 Passos para a Recuperação</h2>
+            <div class="grid-passos">
+                <div class="card">
+                    <h3>1. Cercamento da Área</h3>
+                    <p>Isole a nascente em um raio mínimo de 50 metros utilizando cercas. Isso impede que o gado pisoteie o solo e compacte a terra, permitindo que a água volte a brotar.</p>
+                </div>
+                <div class="card">
+                    <h3>2. Limpeza do Entorno</h3>
+                    <p>Remova entulhos, lixo e espécies invasoras. Libere o canal natural para o fluxo de água sem barreiras artificiais que possam causar assoreamento.</p>
+                </div>
+                <div class="card">
+                    <h3>3. Plantio de Nativas</h3>
+                    <p>Reintroduza árvores nativas da Mata Atlântica ou do bioma local (como Ingá e Sangra-d'água). As raízes ajudam a reretar a água da chuva no lençol freático.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Elemento Interativo: Calculadora/Simulador -->
+        <section id="calculadora">
+            <h2 class="section-title">Simulador de Impacto Ecológico</h2>
+            <div class="calculadora-box">
+                <p class="subtitulo-calc">Estime os benefícios ambientais ao cercar e proteger uma área de nascente:</p>
+                
+                <div class="form-group">
+                    <label for="area">Tamanho da área protegida (em m²):</label>
+                    <input type="number" id="area" placeholder="Ex: 2500" min="1">
+                </div>
+
+                <button class="btn btn-largo" id="btn-calcular">Calcular Benefício Ambiental</button>
+
+                <div id="resultado" class="resultado">
+                    <p><strong>Resultados Estimados da sua Ação:</strong></p>
+                    <p id="arvores-texto" class="resultado-item"></p>
+                    <p id="agua-texto" class="resultado-item"></p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Rodapé Pedagógico (Normas Agrinho) -->
+    <footer>
+        <p><strong>Projeto Pedagógico Agrinho 2026</strong></p>
+        <p>Tema: Sustentabilidade, Inovação e Conservação dos Recursos Hídricos</p>
+        <p>Desenvolvido por Alunos e Professores — Foco no Desenvolvimento Regional do Campo</p>
+    </footer>
+
+    <!-- Vinculando o arquivo JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
